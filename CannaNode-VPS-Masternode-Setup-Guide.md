@@ -47,7 +47,6 @@ Log in to your VPS console as root or sudo user and copy paste lines:
 
     sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/cannanode/cannanode/releases/download/1.0.0.1/CannaNode.Ubuntu16.04.zip && unzip CannaNode.Ubuntu16.04.zip
 
-    ./cnode/./CNODEd
 
 **Configuration Cont.**
 
