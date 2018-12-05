@@ -73,13 +73,9 @@ to exit the editor press Ctrl+o, enter and Ctrl+x
 
 **Start your masternode**
 
-Now, you need to finally start these things in this order – Start the daemon client in the VPS. First go back to your installed wallet directory,
+Now, you need to finally start these things in this order – Start the daemon client in the VPS. 
 
-    cd ~
-
-and then start the wallet using
-
-    ./cnode/./CNODEd
+    cd && ./cnode/./CNODEd
 
 Now, restart Control wallet, go to Masternode tab, select masternode and press "Start alias"
 
