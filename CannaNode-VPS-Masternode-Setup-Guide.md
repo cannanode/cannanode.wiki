@@ -41,7 +41,7 @@ Substitute it with your own values and without the “<>”s
 
 Log in to your VPS console as root or sudo user and copy paste lines:
 
-    cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y
+    cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libzmq3-dev libboost-thread-dev software-properties-common -y
 
     sudo add-apt-repository ppa:bitcoin/bitcoin -y
 
